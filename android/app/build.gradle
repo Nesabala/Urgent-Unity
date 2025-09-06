@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services' // ✅ Firebase plugin
+    id 'kotlin-android' // Required if using Kotlin
+}
+
+android {
+    namespace "com.example.demo" // Change as per your app
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.demo"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    // ✅ Firebase BoM
+    implementation platform('com.google.firebase:firebase-bom:34.0.0')
+
+    // ✅ Firebase Analytics (add others as needed)
+    implementation 'com.google.firebase:firebase-analytics'
+
+    // Optional: Add more Firebase libraries here (Auth, Firestore, etc)
+    // implementation 'com.google.firebase:firebase-auth'
+    // implementation 'com.google.firebase:firebase-firestore'
+}
+

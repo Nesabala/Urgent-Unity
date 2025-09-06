@@ -1,0 +1,60 @@
+{
+   "checksum": "5821ee6a5c0205826acbc5cb00ebce39",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13401120088064637",
+            "date_last_used": "0",
+            "guid": "bf6937af-2743-4976-a522-b2c9e47287ca",
+            "id": "8",
+            "name": "Amazon.co.uk - Online Shopping",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp"
+         }, {
+            "date_added": "13401120088064374",
+            "date_last_used": "0",
+            "guid": "72fb1cc3-af87-42a6-befc-48651194e16f",
+            "id": "7",
+            "name": "Agoda",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=agoda&c=232&locale=*&pf=*&tp=edge&TYPE=3"
+         }, {
+            "date_added": "13401120088063781",
+            "date_last_used": "0",
+            "guid": "cb04c1b0-d4c8-4a0c-bd27-705fb68a0596",
+            "id": "6",
+            "name": "McAfee Security",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html"
+         } ],
+         "date_added": "13401120087647114",
+         "date_last_used": "0",
+         "date_modified": "13401120088064637",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13401120087647114",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13401120087647114",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

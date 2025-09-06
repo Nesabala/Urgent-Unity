@@ -1,0 +1,73 @@
+{
+   "checksum": "f74f7993bd31c07266b1ccf62f964571",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13401120088064637",
+            "date_last_used": "0",
+            "guid": "bf6937af-2743-4976-a522-b2c9e47287ca",
+            "id": "8",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13401120088064374",
+            "date_last_used": "0",
+            "guid": "72fb1cc3-af87-42a6-befc-48651194e16f",
+            "id": "7",
+            "name": "Agoda",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=agoda&c=232&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13401120088063781",
+            "date_last_used": "0",
+            "guid": "cb04c1b0-d4c8-4a0c-bd27-705fb68a0596",
+            "id": "6",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         } ],
+         "date_added": "13401120087647114",
+         "date_last_used": "0",
+         "date_modified": "13401120088064637",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13401120087647114",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13401120087647114",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCLS+RQCZAQAAKg4QABgBIAAoBjAAOABAABIAKhhFaUl4ZzN5OTFiOUpxang2bzZtakV3PT1IA6AGDBKOAQgCEokBChxZY1NUb252RVNQd3FDczRMMmNyVmh2NjhMOTg9EiQ3NzM1OTNkMC03NWMxLTU1MDQtYmQ5ZC1hZDMzOGM4MWE5ZmYYACAAKAAwrKST+44yOLirk/uOMkC4q5P7jjJKHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAwj4CYAASjgEIARKJAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkNTU1YTNkMWUtMTk4ZC01MGFhLWIyY2EtMDE4MmNlZjM1Zjc0GAAgACgAMKukk/uOMjiiq5P7jjJAoquT+44yShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAAMI+AmAAEo4BCAMSiQEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SJGNhOGNiYzE2LTBjMTYtNTI5OC05OWZjLWJhNzYzMWQwZDFkMBgAIAAoADCxpJP7jjI46quT+44yQOqrk/uOMkoceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPVoAZQAAAADCPgJgADAAOAA=",
+   "version": 1
+}

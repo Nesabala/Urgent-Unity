@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686642206863",
+    "project_id": "urgent-unity-72b65",
+    "storage_bucket": "urgent-unity-72b65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686642206863:android:6dae7cde8e72bdb14cb8fa",
+        "android_client_info": {
+          "package_name": "com.example.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqTcVxgHCXZwRbFRoLe7dxszZsQ-J507s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

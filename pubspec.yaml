@@ -1,0 +1,77 @@
+name: demo
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+
+  # Voice Features
+  speech_to_text: ^6.3.0
+  flutter_tts: ^3.7.0
+
+  # Maps & Location
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+  geolocator: ^11.0.0
+  permission_handler: ^11.3.1
+
+  # Firebase
+  firebase_auth: ^4.17.9
+  cloud_firestore: ^4.15.0
+  firebase_storage: ^11.6.10
+
+  # Launch URLs
+  url_launcher: ^6.2.5
+
+  # Fonts
+  google_fonts: ^6.1.0
+
+  # UI & UX
+  image_picker: ^0.8.4+4
+  lottie: ^3.1.0
+  flutter_svg: ^2.0.10+1
+  flutter_custom_clippers: ^2.0.0
+  fluttertoast: ^8.2.4
+  flare_flutter: ^3.0.2
+  animate_do: ^3.3.4
+  font_awesome_flutter: ^10.7.0
+  cupertino_icons: ^1.0.6
+  
+
+  # State Management
+  flutter_bloc: ^8.1.5
+  equatable: ^2.0.5
+
+  # Networking & Utilities
+  dio: ^5.4.2+1
+  http: ^1.2.1
+  weather: ^3.1.1
+  intl: ^0.19.0
+  google_sign_in: ^6.2.1
+  flutter_dynamic_icon: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/svgs/
+    - assets/kumbh.png
+    - assets/background.png
+    - assets/stampede_2003.jpg
+    - assets/stampede_2015.jpg
+    - assets/cholera_1978.jpg
+    - assets/flood_1992.jpg
+    - assets/kumbh_weather_bg.webp
